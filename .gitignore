@@ -1,0 +1,19 @@
+# Ignorar dependencias de Node.js
+node_modules/
+npm-debug.log
+
+# Ignorar archivos compilados de Java
+*.class
+*.jar
+*.war
+
+# Ignorar carpetas generadas por entornos de desarrollo
+.vscode/
+.idea/
+
+# Ignorar variables de entorno o contraseñas
+.env
+
+# Ignorar archivos del sistema operativo
+.DS_Store
+Thumbs.db
